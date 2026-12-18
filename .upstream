@@ -1,0 +1,5 @@
+[upstream]
+	repo = rahulkeerthi/expo-toolkit
+	branch = main
+	path = skills/submitting-android
+	skill = submitting-android
