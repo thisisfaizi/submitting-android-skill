@@ -31,5 +31,7 @@ ln -s "$PWD/submitting-android-skill/skills/submitting-android" ~/.claude/skills
   subscriptions and AI/agentic purchases.
 - New file [`skills/submitting-android/references/play-policy-2026.md`](skills/submitting-android/references/play-policy-2026.md)
   with full policy detail and a pre-submission checklist.
+- New file [`skills/submitting-android/references/store-art-and-icons.md`](skills/submitting-android/references/store-art-and-icons.md):
+  Play icon and feature-graphic specs, the adaptive-icon safe zone, and engine notes (Unity 6.6 adaptive-only icons, AAB).
 - References to other skills/scripts in `expo-toolkit` (e.g. `npm run` tools) are kept as written by
   the original author; they work if you also install [expo-toolkit](https://github.com/rahulkeerthi/expo-toolkit).
