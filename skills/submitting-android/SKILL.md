@@ -7,6 +7,8 @@ description: Google Play Console submission requirements, testing tracks, and po
 
 > **Last policy sync: Oct 30, 2026** (Play policy announcement of Oct 29, 2026). For full detail on every new/updated policy, deadlines and the pre-submission checklist, read `references/play-policy-2026.md`. Re-verify dates on the [Policy Deadlines page](https://support.google.com/googleplay/android-developer/table/12921780) before each release.
 
+> **More references:** `references/store-art-and-icons.md` (icon, feature graphic, adaptive-icon safe zone) and `references/game-engine-release-builds.md` (Unity/engine AAB, upload key in the OS keychain, symbols, stripping test hooks, Data safety for offline kids' apps).
+
 ## Upcoming Deadlines (at a glance)
 
 | Date | What |

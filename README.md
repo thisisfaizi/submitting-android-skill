@@ -33,5 +33,8 @@ ln -s "$PWD/submitting-android-skill/skills/submitting-android" ~/.claude/skills
   with full policy detail and a pre-submission checklist.
 - New file [`skills/submitting-android/references/store-art-and-icons.md`](skills/submitting-android/references/store-art-and-icons.md):
   Play icon and feature-graphic specs, the adaptive-icon safe zone, and engine notes (Unity 6.6 adaptive-only icons, AAB).
+- New file [`skills/submitting-android/references/game-engine-release-builds.md`](skills/submitting-android/references/game-engine-release-builds.md):
+  Unity/engine AAB builds, upload key outside the project with the password in the OS keychain, symbols upload,
+  stripping exported-activity test extras from store builds, and Data safety for kids' apps with no INTERNET permission.
 - References to other skills/scripts in `expo-toolkit` (e.g. `npm run` tools) are kept as written by
   the original author; they work if you also install [expo-toolkit](https://github.com/rahulkeerthi/expo-toolkit).
